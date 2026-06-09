@@ -1,0 +1,10 @@
+{
+  "name": "YOOS / YOQOS Simulator",
+  "description": "A highly polished OS installation and desktop simulator with dynamic device detection, realistic setup flows, and a custom interactive desktop environment.",
+  "requestFramePermissions": [
+    "fullscreen"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
